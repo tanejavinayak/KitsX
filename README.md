@@ -83,3 +83,9 @@ Here are some usage examples:
         }
     }
 ```
+
+## Credits
+
+- [Darkxx14](https://github.com/Darkxx14) (XyrisPlugins) – original author
+- [Sathvikxx1](https://github.com/Sathvikxx1) – contributor
+- [tanejavinayak](https://github.com/tanejavinayak) – current maintainer
